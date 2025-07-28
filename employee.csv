@@ -1,0 +1,6 @@
+order_id,order_date,region,product_category,price,quantity,text_review,total_sales
+abc123,2023-01-01,North,Electronics,1500,2,"Great product, fast delivery!",3000
+def456,2023-01-02,South,Books,400,1,"Book was informative.",400
+ghi789,2023-01-03,East,Clothing,700,3,"Size was perfect.",2100
+jkl012,2023-01-04,West,Home,1200,1,"Product was damaged.",1200
+mno345,2023-01-05,North,Books,450,2,"Fast and reliable.",900
